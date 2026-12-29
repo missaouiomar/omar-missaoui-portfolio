@@ -813,53 +813,27 @@ section[id] {
 }
 
 
-/* SCREENSHOT PLACEHOLDERS */
+/* SCREENSHOTS */
 
-.evidence-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-    margin-top: 30px;
-}
-
-.evidence-card {
+.evidence-figure {
+    max-width: 640px;
+    margin: 30px 0 0;
     border: 1px solid var(--border);
     border-radius: 8px;
     overflow: hidden;
     background: var(--bg-card);
 }
 
-.evidence-placeholder {
-    min-height: 190px;
-    padding: 30px 15px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    background: linear-gradient(
-            135deg,
-            rgba(163, 255, 101, 0.045),
-            transparent
-    );
+.evidence-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
-.evidence-placeholder > span {
-    color: var(--green);
-    font-size: 35px;
-    margin-bottom: 15px;
-}
-
-.evidence-placeholder p {
-    font-size: 13px;
-    font-weight: 600;
-}
-
-.evidence-placeholder small {
+.evidence-figure figcaption {
+    padding: 14px 16px;
     color: var(--muted);
-    font-family: 'DM Mono', monospace;
-    font-size: 10px;
-    margin-top: 10px;
+    font-size: 12px;
 }
 
 
@@ -1133,8 +1107,7 @@ footer {
     .skills-grid,
     .training-grid,
     .education-grid,
-    .rules-grid,
-    .evidence-grid {
+    .rules-grid {
         grid-template-columns: 1fr;
     }
 

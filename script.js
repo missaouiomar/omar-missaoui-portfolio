@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const animatedElements = document.querySelectorAll(
         ".stats, .content-section, .skill-card, .education-card, " +
         ".training-card, .project-card, .architecture-node, " +
-        ".rule-card, .evidence-card"
+        ".rule-card, .evidence-figure"
     );
 
 
