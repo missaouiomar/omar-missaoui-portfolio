@@ -9,6 +9,11 @@ A Python-based SOC assistant integrating Wazuh, OpenSearch and Google Gemini for
 
 Repository: https://github.com/missaouiomar/ai-incident-response-agent
 
+### Cloud SOC Lab on AWS
+A Security Operations Center deployed with Terraform and Bash: Wazuh, Shuffle, an IPsec tunnel between two sites, attack scenarios mapped to MITRE ATT&CK and an automatic block of SSH brute force.
+
+Repository: https://github.com/missaouiomar/aws-cloud-soc-lab
+
 ### Network IDS Lab — Suricata Behind FortiGate
 An isolated network-security lab combining Suricata IDS, FortiGate-VM, Kali Linux, Ubuntu and EveBox. Includes five custom detection rules mapped to MITRE ATT&CK and firewall-filtering visibility tests.
 
